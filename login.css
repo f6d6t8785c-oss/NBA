@@ -39,7 +39,7 @@ body{
     background-color:#041844 ;
     width: 100%;
     font-size: 20px;
-    width: 100%;
+    justify-content: center;
 }
 .others{
     font-size: 20px;
@@ -60,6 +60,7 @@ input[type="text"], input[type="password"]{
     border: 0px;
     border-radius: 5px;
     font-size: 16px;
+    height: auto;
 }
 .input-group{
     position: relative;
